@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "John",
+      "email": "john@example.com"
+    },
+    {
+      "name": "nick",
+      "email": "nick@gmail.com",
+      "id": 3
+    },
+    {
+      "name": "ramya",
+      "email": "ramya@gmail.com",
+      "id": 4
+    }
+  ]
+}
